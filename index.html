@@ -1,0 +1,359 @@
+# HOME PAGE — BORRACHARIA MALTA
+
+```html
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Borracharia Malta</title>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:Arial, Helvetica, sans-serif;
+    }
+
+    body{
+      background:#050505;
+      color:white;
+      overflow-x:hidden;
+    }
+
+    header{
+      width:100%;
+      min-height:100vh;
+      background:
+      linear-gradient(rgba(0,0,0,.75), rgba(0,0,0,.75)),
+      url('https://images.unsplash.com/photo-1486006920555-c77dcf18193c?q=80&w=1600&auto=format&fit=crop');
+      background-size:cover;
+      background-position:center;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      text-align:center;
+      padding:20px;
+    }
+
+    .hero h1{
+      font-size:80px;
+      color:#ff0000;
+      text-shadow:
+      0 0 10px #ff0000,
+      0 0 20px #ff0000,
+      0 0 40px #ff0000;
+      margin-bottom:20px;
+      animation:neon 2s infinite alternate;
+    }
+
+    @keyframes neon{
+      from{
+        text-shadow:
+        0 0 10px #ff0000,
+        0 0 20px #ff0000,
+        0 0 40px #ff0000;
+      }
+      to{
+        text-shadow:
+        0 0 20px #ff0000,
+        0 0 40px #ff0000,
+        0 0 80px #ff0000;
+      }
+    }
+
+    .hero p{
+      font-size:24px;
+      margin-bottom:30px;
+      color:#f1f1f1;
+    }
+
+    .btn{
+      display:inline-block;
+      padding:15px 35px;
+      background:#25d366;
+      color:white;
+      text-decoration:none;
+      border-radius:50px;
+      font-size:20px;
+      font-weight:bold;
+      transition:.3s;
+      box-shadow:0 0 20px #25d366;
+    }
+
+    .btn:hover{
+      transform:scale(1.1);
+    }
+
+    section{
+      padding:80px 8%;
+    }
+
+    .title{
+      font-size:45px;
+      color:#ffcc00;
+      margin-bottom:50px;
+      text-align:center;
+      text-shadow:0 0 15px #ffcc00;
+    }
+
+    .cards{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+      gap:25px;
+    }
+
+    .card{
+      background:#111;
+      border:2px solid #ff0000;
+      border-radius:20px;
+      overflow:hidden;
+      transition:.4s;
+      box-shadow:0 0 15px rgba(255,0,0,.4);
+    }
+
+    .card:hover{
+      transform:translateY(-10px);
+      box-shadow:0 0 25px rgba(255,0,0,.9);
+    }
+
+    .card img{
+      width:100%;
+      height:220px;
+      object-fit:cover;
+    }
+
+    .card-content{
+      padding:20px;
+      text-align:center;
+    }
+
+    .card-content h3{
+      color:#ffcc00;
+      margin-bottom:10px;
+      font-size:26px;
+    }
+
+    .card-content p{
+      color:#ccc;
+      margin-bottom:15px;
+    }
+
+    .price{
+      font-size:28px;
+      color:#25d366;
+      font-weight:bold;
+    }
+
+    .services{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+      gap:20px;
+    }
+
+    .service-box{
+      background:#111;
+      padding:35px;
+      border-radius:20px;
+      text-align:center;
+      border:2px solid #ffcc00;
+      box-shadow:0 0 20px rgba(255,204,0,.4);
+    }
+
+    .service-box h3{
+      margin-top:15px;
+      margin-bottom:15px;
+      color:#ffcc00;
+      font-size:28px;
+    }
+
+    .service-box p{
+      color:#ddd;
+      line-height:1.6;
+    }
+
+    .location{
+      text-align:center;
+      background:#0c0c0c;
+      border-top:3px solid #ff0000;
+      border-bottom:3px solid #ff0000;
+    }
+
+    .location p{
+      font-size:22px;
+      margin-top:20px;
+      color:#ddd;
+    }
+
+    footer{
+      padding:40px;
+      text-align:center;
+      background:black;
+      color:#aaa;
+      border-top:2px solid #ff0000;
+    }
+
+    footer h2{
+      color:#ff0000;
+      margin-bottom:15px;
+      text-shadow:0 0 15px #ff0000;
+    }
+
+    .social{
+      margin-top:20px;
+    }
+
+    .social a{
+      color:white;
+      margin:0 10px;
+      font-size:22px;
+      text-decoration:none;
+    }
+
+    @media(max-width:768px){
+      .hero h1{
+        font-size:48px;
+      }
+
+      .hero p{
+        font-size:18px;
+      }
+
+      .title{
+        font-size:35px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="hero">
+      <h1>BORRACHARIA MALTA</h1>
+      <p>
+        Venda de Pneus • Rodas • Baterias • Socorro 24h • Balanceamento
+      </p>
+
+      <a class="btn" href="https://wa.me/5551981415593" target="_blank">
+        CHAMAR NO WHATSAPP
+      </a>
+    </div>
+  </header>
+
+  <section>
+    <h2 class="title">PNEUS EM PROMOÇÃO</h2>
+
+    <div class="cards">
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1549399542-7e3f8b79c341?q=80&w=1200&auto=format&fit=crop">
+        <div class="card-content">
+          <h3>Pneu Aro 13</h3>
+          <p>Pneus novos e seminovos com garantia.</p>
+          <div class="price">R$ 249,90</div>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?q=80&w=1200&auto=format&fit=crop">
+        <div class="card-content">
+          <h3>Pneu Aro 15</h3>
+          <p>Alta performance e segurança.</p>
+          <div class="price">R$ 399,90</div>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1489824904134-891ab64532f1?q=80&w=1200&auto=format&fit=crop">
+        <div class="card-content">
+          <h3>Rodas Esportivas</h3>
+          <p>Modelos esportivos e personalizados.</p>
+          <div class="price">R$ 899,90</div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <section>
+    <h2 class="title">NOSSOS SERVIÇOS</h2>
+
+    <div class="services">
+
+      <div class="service-box">
+        <h3>Troca de Pneus</h3>
+        <p>Serviço rápido e profissional para carros e motos.</p>
+      </div>
+
+      <div class="service-box">
+        <h3>Balanceamento</h3>
+        <p>Mais estabilidade e segurança para seu veículo.</p>
+      </div>
+
+      <div class="service-box">
+        <h3>Socorro 24h</h3>
+        <p>Atendimento emergencial em Porto Alegre.</p>
+      </div>
+
+      <div class="service-box">
+        <h3>Baterias</h3>
+        <p>Baterias automotivas com ótimo preço.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="location">
+    <h2 class="title">LOCALIZAÇÃO</h2>
+
+    <p>
+      Avenida Baltazar de Oliveira Garcia — Porto Alegre/RS
+    </p>
+
+    <br><br>
+
+    <a class="btn" href="https://maps.google.com" target="_blank">
+      VER LOCALIZAÇÃO
+    </a>
+  </section>
+
+  <footer>
+    <h2>BORRACHARIA MALTA</h2>
+
+    <p>
+      Atendimento rápido • Qualidade • Melhor preço da região
+    </p>
+
+    <div class="social">
+      <a href="https://wa.me/5551981415593">WhatsApp</a>
+    </div>
+
+    <br>
+
+    <p>
+      © 2026 - Todos os direitos reservados.
+    </p>
+  </footer>
+
+</body>
+</html>
+```
+
+# COMO USAR
+
+1. Abra o VS Code.
+2. Crie um arquivo chamado `index.html`.
+3. Cole todo o código acima.
+4. Salve.
+5. Abra o arquivo no navegador.
+
+# PUBLICAR ONLINE
+
+Você pode publicar gratuitamente em:
+
+* GitHub Pages
+* Netlify
+* Vercel
+
+O site ficará funcionando no celular e computador.
